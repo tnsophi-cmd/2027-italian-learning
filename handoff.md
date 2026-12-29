@@ -1,0 +1,35 @@
+# handoff.md
+
+- **更新時間**：2026-12-29
+- **Git push 狀態**：尚未初始化 Git / 尚未設定遠端 repo
+
+## 目前狀態
+
+- 已完成專案初始化（建立 `README.md`、`AGENTS.md`、`ANTIGRAVITY.md`、`handoff.md`、`.gitignore`）。
+- 已建立半年學習進度表：[study-plan.md](study-plan.md)（2027 年 1 月～6 月，對應江書宏老師《6個月學會義大利語A1》共 6 課、34 堂影片）。
+- 已完成**第 1 堂影片《義大利文母音：怎麼發？》**的重點筆記、獨立音檔與內嵌音軌網頁：
+  - 網頁版（手機／離線可直接播放）：[lesson-01/index.html](lesson-01/index.html)
+  - 筆記表格：[lesson-01/lesson-01-vowels.md](lesson-01/lesson-01-vowels.md)
+- 已完成**第 2 堂影片《義大利文字母》**的重點筆記、26 個逐字音檔、4 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-02/index.html](lesson-02/index.html)
+  - 筆記表格：[lesson-02/lesson-02-alphabet.md](lesson-02/lesson-02-alphabet.md)
+- 已完成**第 3 堂影片《義大利文子音g：怎麼發？》**的重點筆記、7 個單字音檔、4 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-03/index.html](lesson-03/index.html)
+  - 筆記表格：[lesson-03/lesson-03-consonant-g.md](lesson-03/lesson-03-consonant-g.md)
+- 已完成**第 4 堂影片《義大利文子音c：怎麼發？》**的重點筆記、8 個單字音檔、4 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-04/index.html](lesson-04/index.html)
+  - 筆記表格：[lesson-04/lesson-04-consonant-c.md](lesson-04/lesson-04-consonant-c.md)
+- 已完成**第 5 堂影片《義大利文子音群sc：怎麼發？》**的重點筆記、7 個單字音檔、4 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-05/index.html](lesson-05/index.html)
+  - 筆記表格：[lesson-05/lesson-05-sc.md](lesson-05/lesson-05-sc.md)
+- 已建立統一課程總目錄首頁：[index.html](index.html)（串連第 1～5 堂）。
+
+## 下一步
+
+1. 發佈至 GitHub Pages 取得永久固定網址（`https://tnsophi-cmd.github.io/2027-italian-learning/`）。
+2. 繼續整理第 6 堂影片並同步更新總目錄與 GitHub Pages。
+3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
+
+## 阻礙
+
+- 目前無。

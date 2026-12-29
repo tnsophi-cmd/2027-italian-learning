@@ -1,0 +1,30 @@
+# 秘密與環境變數
+.env
+.env.*
+*.pem
+*.key
+*token*
+*credentials*
+*secret*
+
+# 瀏覽器與登入狀態
+*cookie*
+cookies.txt
+
+# 快取與系統檔
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.cache/
+tmp/
+
+# 網頁已內嵌音檔，推送 GitHub 時排除重複的獨立 mp3 與說明檔
+*.mp3
+*.description
+
+# 依賴目錄
+node_modules/
+.venv/
+venv/
