@@ -40,12 +40,15 @@
 - 已完成**第 11 堂影片《義大利文彈舌音r：怎麼發？》**的重點筆記、3 段實戰練習音檔及內嵌音軌網頁（已移除原本 12 分鐘長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-11/index.html](lesson-11/index.html)
   - 筆記表格：[lesson-11/lesson-11-r.md](lesson-11/lesson-11-r.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～11 堂已完整齊全！**）。
+- 已完成**第 12 堂影片《義大利文重音：怎麼處理？》**的重點筆記、6 個單字拆解音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-12/index.html](lesson-12/index.html)
+  - 筆記表格：[lesson-12/lesson-12-stress.md](lesson-12/lesson-12-stress.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～12 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 先放鬆練習 `11-1`（吹氣）與 `11-2`（`brrr → rrr`），不急著一次到位。
-2. 準備好第 12 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 第 1～12 堂發音與重音規則全套已完成！可以用第 8 堂發音之歌＋第 12 堂重音規則練習拼讀任何義大利單字。
+2. 準備好第 13 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
