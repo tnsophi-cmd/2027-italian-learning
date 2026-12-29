@@ -52,12 +52,15 @@
 - 已完成**第 15 堂影片《義大利文名詞｜-o/-a結尾》**的重點筆記、10 個示範單字＋1 段總複習音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-15/index.html](lesson-15/index.html)
   - 筆記表格：[lesson-15/lesson-15-nouns.md](lesson-15/lesson-15-nouns.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～15 堂已完整齊全！**）。
+- 已完成**第 16 堂影片《義大利文名詞｜-e結尾》**的重點筆記、4 段示範與秘訣音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-16/index.html](lesson-16/index.html)
+  - 筆記表格：[lesson-16/lesson-16-nouns-e.md](lesson-16/lesson-16-nouns-e.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～16 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 熟記名詞 4 大字尾：`-a`（陰單）、`-o`（陽單）、`-i`（陽複）、`-e`（陰複）。
-2. 準備好第 16 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 記住名詞兩組口訣：機車組（`-o/-i`、`-a/-e`）、隨和組（`-e → -i`，不確定陰陽性先猜陽性）。
+2. 準備好第 17 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
