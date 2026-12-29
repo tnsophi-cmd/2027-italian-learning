@@ -34,12 +34,15 @@
 - 已完成**第 9 堂影片《義大利文清濁音b、p、d、t：怎麼發？》**的重點筆記、對比音檔與 4 個逐字示範音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-09/index.html](lesson-09/index.html)
   - 筆記表格：[lesson-09/lesson-09-bpdt.md](lesson-09/lesson-09-bpdt.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～9 堂已完整齊全！**）。
+- 已完成**第 10 堂影片《義大利文雙子音：怎麼發？》**的重點筆記、`cappuccino` 與 `casa vs cassa` 對比音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-10/index.html](lesson-10/index.html)
+  - 筆記表格：[lesson-10/lesson-10-double.md](lesson-10/lesson-10-double.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～10 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 練習摸喉嚨分辨清音（`p / t`）與濁音（`b / d`），反覆聽 `ballare` vs `parlare`。
-2. 準備好第 10 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 多聽辨 `casa` vs `cassa` 體會雙子音拉長一拍的節奏感。
+2. 準備好第 11 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
