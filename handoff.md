@@ -25,12 +25,15 @@
 - 已完成**第 7 堂影片《義大利文子音群gl：怎麼發？》**的重點筆記、4 個單字音檔、3 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-07/index.html](lesson-07/index.html)
   - 筆記表格：[lesson-07/lesson-07-gl.md](lesson-07/lesson-07-gl.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（目前收錄第 1～5、7 堂）。
+- 已完成**第 8 堂影片《義大利文發音之歌》**的重點筆記、4 段口訣音檔、2 段完整示範／伴奏音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-08/index.html](lesson-08/index.html)
+  - 筆記表格：[lesson-08/lesson-08-song.md](lesson-08/lesson-08-song.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（目前收錄第 1～5、7、8 堂）。
 
 ## 下一步
 
-1. 熟練 `gli` 軟音單字（`figlio`、`biglietto`）。
-2. 若要補上第 6 堂或繼續第 8 堂，貼上網址即可自動整理並同步更新至固定網址。
+1. 跟唱第 8 堂發音之歌，把前面 `c`、`g`、`gn`、`gl`、`sc`、`r/l` 的發音規則一次複習熟練！
+2. 若要補上第 6 堂或繼續第 9 堂，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
