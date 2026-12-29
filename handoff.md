@@ -61,12 +61,15 @@
 - 已完成**第 18 堂影片《義大利文定冠詞》**的重點筆記、9 段單字示範＋1 段總複習音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-18/index.html](lesson-18/index.html)
   - 筆記表格：[lesson-18/lesson-18-articles.md](lesson-18/lesson-18-articles.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～18 堂已完整齊全！**）。
+- 已完成**第 19 堂影片《義大利文不定冠詞》**的重點筆記、9 句購物實例＋1 段總複習音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-19/index.html](lesson-19/index.html)
+  - 筆記表格：[lesson-19/lesson-19-indefinite.md](lesson-19/lesson-19-indefinite.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～19 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 先記熟定冠詞主力 4 個（`la / le / il / i`），再搭配 `lo / gli / l'` 的 3 個開頭條件。
-2. 準備好第 19 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 熟練購物萬用句型 **`Vorrei comprare un/uno/una/un'…`**（我想買…）。
+2. 準備好第 20 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
