@@ -22,12 +22,15 @@
 - 已完成**第 5 堂影片《義大利文子音群sc：怎麼發？》**的重點筆記、7 個單字音檔、4 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-05/index.html](lesson-05/index.html)
   - 筆記表格：[lesson-05/lesson-05-sc.md](lesson-05/lesson-05-sc.md)
-- 已建立統一課程總目錄首頁：[index.html](index.html)（串連第 1～5 堂）。
+- 已完成**第 7 堂影片《義大利文子音群gl：怎麼發？》**的重點筆記、4 個單字音檔、3 段重點音檔與內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-07/index.html](lesson-07/index.html)
+  - 筆記表格：[lesson-07/lesson-07-gl.md](lesson-07/lesson-07-gl.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（目前收錄第 1～5、7 堂）。
 
 ## 下一步
 
-1. 發佈至 GitHub Pages 取得永久固定網址（`https://tnsophi-cmd.github.io/2027-italian-learning/`）。
-2. 繼續整理第 6 堂影片並同步更新總目錄與 GitHub Pages。
+1. 熟練 `gli` 軟音單字（`figlio`、`biglietto`）。
+2. 若要補上第 6 堂或繼續第 8 堂，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
