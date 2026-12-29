@@ -70,12 +70,15 @@
 - 已完成**第 21 堂影片《義大利文物主形容詞｜所有格》**的重點筆記、6 段例句音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-21/index.html](lesson-21/index.html)
   - 筆記表格：[lesson-21/lesson-21-possessive.md](lesson-21/lesson-21-possessive.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～21 堂已完整齊全！**）。
+- 已完成**第 22 堂影片《義大利文反身動詞》**的重點筆記、1 段對比＋6 人稱獨立音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-22/index.html](lesson-22/index.html)
+  - 筆記表格：[lesson-22/lesson-22-reflexive.md](lesson-22/lesson-22-reflexive.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～22 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 熟記所有格口訣：一般都要加定冠詞（`il mio / la mia`），但**單數家人不加**（`mio fratello`）。
-2. 準備好第 22 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 熟記 6 個反身代名詞：`mi / ti / si / ci / vi / si`（放在動詞前面）。
+2. 準備好第 23 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
