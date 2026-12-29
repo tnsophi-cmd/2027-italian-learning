@@ -64,12 +64,15 @@
 - 已完成**第 19 堂影片《義大利文不定冠詞》**的重點筆記、9 句購物實例＋1 段總複習音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-19/index.html](lesson-19/index.html)
   - 筆記表格：[lesson-19/lesson-19-indefinite.md](lesson-19/lesson-19-indefinite.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～19 堂已完整齊全！**）。
+- 已完成**第 20 堂影片《義大利文形容詞》**的重點筆記、6 段搭配示範＋1 段總複習音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-20/index.html](lesson-20/index.html)
+  - 筆記表格：[lesson-20/lesson-20-adj.md](lesson-20/lesson-20-adj.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～20 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 熟練購物萬用句型 **`Vorrei comprare un/uno/una/un'…`**（我想買…）。
-2. 準備好第 20 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 熟練名詞＋形容詞一致變化：機車組（`rosso/rossa/rossi/rosse`）、隨和組（`verde/verdi`）。
+2. 準備好第 21 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
