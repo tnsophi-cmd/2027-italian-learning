@@ -76,12 +76,15 @@
 - 已完成**第 23 堂影片《義大利文情態動詞：potere｜volere｜dovere》**的重點筆記、變化表音檔＋7 句旅遊實用例句音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
   - 網頁版（手機／離線可直接播放）：[lesson-23/index.html](lesson-23/index.html)
   - 筆記表格：[lesson-23/lesson-23-modals.md](lesson-23/lesson-23-modals.md)
-- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～23 堂已完整齊全！**）。
+- 已完成**第 24 堂影片《現在進行式｜stare 動詞｜stare per》**的重點筆記、變化音檔＋7 句例句音檔及內嵌音軌網頁（已移除原本整段長 MP3）：
+  - 網頁版（手機／離線可直接播放）：[lesson-24/index.html](lesson-24/index.html)
+  - 筆記表格：[lesson-24/lesson-24-stare.md](lesson-24/lesson-24-stare.md)
+- 已發佈至 GitHub Pages 永久網址：`https://tnsophi-cmd.github.io/2027-italian-learning/`（**第 1～24 堂已完整齊全！**）。
 
 ## 下一步
 
-1. 先背熟旅遊神句：`Posso pagare con carta?`、`Posso usare il bagno?`、`Posso provare…?`。
-2. 準備好第 24 堂時，貼上網址即可自動整理並同步更新至固定網址。
+1. 區分 `sta per mangiare`（正要吃）vs `sta mangiando`（正在吃）。
+2. 準備好第 25 堂時，貼上網址即可自動整理並同步更新至固定網址。
 3. 若想將專案同步到 GitHub 或 Obsidian，先確認目標 repo／vault 路徑再進行設定。
 
 ## 阻礙
